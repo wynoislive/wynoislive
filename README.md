@@ -1,7 +1,14 @@
 <div align="center">
 
-<!-- Animated Typing Header -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&multiline=true&repeat=true&width=750&height=100&lines=Hey+there%2C+I'm+Wyno+(Harsh+Khatri)+%F0%9F%91%8B;Full-Stack+Dev+%7C+AI%2FML+Explorer+%7C+Gamer" alt="Typing SVG" />
+<!-- Animated Wave Header -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:00F7FF,100:9146FF&height=180&section=header&text=WYNO%20%7C%20HARSH%20KHATRI&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=Full-Stack%20Dev%20%E2%80%A2%20AI%2FML%20Explorer%20%E2%80%A2%20Gamer&descAlignY=58&descSize=16&animation=fadeIn" width="100%" alt="Header Banner" />
+
+<!-- Animated Typing SVG -->
+<a href="https://github.com/wynoislive">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2800&pause=900&color=00F7FF&center=true&vCenter=true&multiline=true&repeat=true&width=750&height=100&lines=Hi+there%2C+I'm+%40wynoislive+(Harsh+Khatri)+%F0%9F%91%8B;Systems%2C+AI%2FML+%26+Full-Stack+Engineering;Gaming+%7C+Streaming+%7C+Building+Cool+Tech" alt="Typing SVG" />
+</a>
+
+<br/>
 
 <!-- Social & Contact Badges -->
 <p>
@@ -11,9 +18,9 @@
   <a href="mailto:wynoislive1@gmail.com"><img src="https://img.shields.io/badge/Gmail-wynoislive1@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
 </p>
 
-<!-- Profile Views Counter -->
+<!-- Profile Views -->
 <p>
-  <img src="https://komarev.com/ghpvc/?username=wynoislive&label=PROFILE+VIEWS&color=00F7FF&style=flat-square" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=wynoislive&label=PROFILE%20VIEWS&color=00F7FF&style=for-the-badge" alt="Profile Views" />
 </p>
 
 </div>
@@ -24,12 +31,14 @@
 
 ```yaml
 name: Harsh Khatri (Wyno)
+handle: "@wynoislive"
 pronouns: Master
-focus:
-  - Building full-stack applications, AI video engines & game tools
-  - Exploring AI/ML & neural rendering
-  - Streaming competitive gameplay & creating content
-collaboration: Open to dev projects, AI/ML collabs & creator tech
+interests:
+  - Competitive Gaming & Live Streaming
+  - Artificial Intelligence & Machine Learning
+  - High-Performance Systems, Mobile & Full-Stack Apps
+currently_learning: AI/ML, Neural Rendering & Systems Programming
+looking_to_collaborate: Open to AI/ML projects, developer tools & creator tech
 fun_fact: "There is nothing funny."
 ```
 
@@ -39,16 +48,27 @@ fun_fact: "There is nothing funny."
 
 <div align="center">
 
+<!-- Animated Subheader -->
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2500&pause=1000&color=9146FF&center=true&vCenter=true&width=500&height=40&lines=Languages+%26+Core+Technologies;Systems+%E2%80%A2+Web+%E2%80%A2+Mobile+%E2%80%A2+AI" alt="Tech Stack Typing" />
+
+<br/>
+
 **Languages**  
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![Swift](https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
 
-**Frameworks, Databases & Infra**  
+<br/>
+
+**Frameworks, Databases & Infrastructure**  
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
@@ -68,9 +88,9 @@ fun_fact: "There is nothing funny."
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
-| **🎵 Moody Music** | Full-stack music streaming ecosystem & Discord bot with a 10-band Web Audio DSP equalizer | `Node.js` `React` `Lavalink` `PostgreSQL` `Redis` |
-| **🧠 NeuroFrame Mobile** | Parametric AI video upscaling & frame-interpolation engine for Android | `C++ NDK` `OpenGL ES` `ONNX` `Vulkan` `Compose` |
-| **🖥️ LyXel** | Low-latency Windows Android ADB/scrcpy screen mirroring & input-mapping suite (240 FPS) | `C++` `ADB` `scrcpy` `Win32` |
+| **🎵 Moody Music** | Full-stack music streaming ecosystem & Discord bot with a 10-band Web Audio DSP equalizer | `TypeScript` `Node.js` `React` `PostgreSQL` `Redis` |
+| **🧠 NeuroFrame Mobile** | Parametric AI video upscaling & frame-interpolation engine for mobile | `C++ NDK` `ONNX` `Vulkan` `OpenGL ES` `Kotlin` |
+| **🖥️ LyXel** | Low-latency Windows Android ADB/scrcpy screen mirroring & input-mapping suite (240 FPS) | `C++` `Rust` `ADB` `scrcpy` `Win32` |
 | **⚙️ WynoOptimizer** | Lightweight Windows system optimization & automated cleanup utility | `C++` `Win32 API` |
 
 ---
@@ -78,13 +98,15 @@ fun_fact: "There is nothing funny."
 ### 📊 GitHub Telemetry
 
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=wynoislive&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Wyno's GitHub Stats" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=wynoislive&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
+  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=wynoislive&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F7FF&icon_color=9146FF" alt="Wyno's GitHub Stats" />
+  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=wynoislive&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F7FF" alt="Top Languages" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=wynoislive&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=wynoislive&theme=tokyonight&hide_border=true&background=0D1117&ring=00F7FF&fire=9146FF&currStreakLabel=00F7FF" alt="GitHub Streak" />
 </div>
 
-<!-- Animated Footer Wave -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:00F7FF&height=100&section=footer" width="100%" />
+<br/>
+
+<!-- Animated Wave Footer -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:9146FF,50:00F7FF,100:0D1117&height=120&section=footer" width="100%" alt="Footer Banner" />
