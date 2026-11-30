@@ -150,7 +150,7 @@ fun_fact: "There is nothing funny."
 
 <div align="center">
   <!-- GitHub Activity Graph -->
-  <img src="./profile-3d-contrib/activity-graph.svg" width="100%" alt="Activity Graph" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=wynoislive&bg_color=0D1117&color=00F7FF&line=9146FF&point=00F7FF&area=true&hide_border=true" width="95%" alt="Activity Graph" />
 </div>
 
 <br/>
