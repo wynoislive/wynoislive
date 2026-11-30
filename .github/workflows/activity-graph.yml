@@ -1,0 +1,31 @@
+name: Generate Activity Graph
+on:
+  schedule:
+    - cron: "0 */12 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: Ashutosh00710/github-readme-activity-graph@main
+        with:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: wynoislive
+          BG_COLOR: "0D1117"
+          COLOR: "00F7FF"
+          LINE: "9146FF"
+          POINT: "00F7FF"
+          AREA: "true"
+          HIDE_BORDER: "true"
+          OUTPUT_PATH: "./profile-3d-contrib/activity-graph.svg"
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile-3d-contrib/activity-graph.svg
+          git diff --quiet && git diff --staged --quiet || git commit -m "chore: update activity graph"
+          git push

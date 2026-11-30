@@ -150,7 +150,7 @@ fun_fact: "There is nothing funny."
 
 <div align="center">
   <!-- GitHub Activity Graph -->
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=wynoislive&bg_color=0D1117&color=00F7FF&line=9146FF&point=00F7FF&area=true&hide_border=true" alt="Activity Graph" width="95%" />
+  <img src="./profile-3d-contrib/activity-graph.svg" width="100%" alt="Activity Graph" />
 </div>
 
 <br/>
