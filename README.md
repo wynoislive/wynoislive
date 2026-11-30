@@ -36,7 +36,7 @@ pronouns: Master
 interests:
   - Competitive Gaming & Live Streaming
   - Artificial Intelligence & Machine Learning
-  - High-Performance Systems, Mobile & Full-Stack Apps
+  - High-Performance Systems, Game Servers & Audio Engines
 currently_learning: AI/ML, Neural Rendering & Systems Programming
 looking_to_collaborate: Open to AI/ML projects, developer tools & creator tech
 fun_fact: "There is nothing funny."
@@ -84,14 +84,39 @@ fun_fact: "There is nothing funny."
 
 ---
 
-### 🚀 Featured Builds
+### 🚀 Featured Repositories & Builds
 
-| Project | Description | Stack |
+| Project / Repository | Description | Stack |
 | :--- | :--- | :--- |
-| **🎵 Moody Music** | Full-stack music streaming ecosystem & Discord bot with a 10-band Web Audio DSP equalizer | `TypeScript` `Node.js` `React` `PostgreSQL` `Redis` |
+| [**🎵 JMusicBot-DAVE**](https://github.com/wynoislive/JMusicBot-DAVE) | Enhanced Discord music bot updated with Discord Audio & Video End-to-End Encryption (**DAVE**) protocol support | `Java` `JDA` `Discord DAVE` `Audio` |
+| [**🛡️ AegisGuard**](https://github.com/wynoislive/AegisGuard) | High-performance server security, anti-cheat & protection system built for resilient multiplayer environments | `Java` `Security` `Anti-Cheat` |
+| [**💎 OreHider**](https://github.com/wynoislive/OreHider) | Lightweight, packet-level anti-Xray engine that conceals underground ores with minimal server overhead | `Java` `Packets` `Minecraft` |
+| [**🌊 wavelink-wyno**](https://github.com/wynoislive/wavelink-wyno) | Custom Lavalink audio wrapper & client enhancements for low-latency Discord music streaming | `Python` `Lavalink` `WebSockets` |
+| [**🌍 WynoWorldGen**](https://github.com/wynoislive/WynoWorldGen) | Custom procedural terrain & biome world generator engineered for unique game landscapes | `Java` `Procedural Gen` `Noise` |
+| **🎧 Moody Music** | Full-stack music streaming ecosystem & Discord bot with a 10-band Web Audio DSP equalizer | `TypeScript` `Node.js` `React` `PostgreSQL` `Redis` |
 | **🧠 NeuroFrame Mobile** | Parametric AI video upscaling & frame-interpolation engine for mobile | `C++ NDK` `ONNX` `Vulkan` `OpenGL ES` `Kotlin` |
 | **🖥️ LyXel** | Low-latency Windows Android ADB/scrcpy screen mirroring & input-mapping suite (240 FPS) | `C++` `Rust` `ADB` `scrcpy` `Win32` |
 | **⚙️ WynoOptimizer** | Lightweight Windows system optimization & automated cleanup utility | `C++` `Win32 API` |
+
+<br/>
+
+<div align="center">
+  <a href="https://github.com/wynoislive/JMusicBot-DAVE">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=wynoislive&repo=JMusicBot-DAVE&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F7FF&icon_color=9146FF" alt="JMusicBot-DAVE" />
+  </a>
+  <a href="https://github.com/wynoislive/AegisGuard">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=wynoislive&repo=AegisGuard&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F7FF&icon_color=9146FF" alt="AegisGuard" />
+  </a>
+  <a href="https://github.com/wynoislive/OreHider">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=wynoislive&repo=OreHider&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F7FF&icon_color=9146FF" alt="OreHider" />
+  </a>
+  <a href="https://github.com/wynoislive/wavelink-wyno">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=wynoislive&repo=wavelink-wyno&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F7FF&icon_color=9146FF" alt="wavelink-wyno" />
+  </a>
+  <a href="https://github.com/wynoislive/WynoWorldGen">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=wynoislive&repo=WynoWorldGen&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F7FF&icon_color=9146FF" alt="WynoWorldGen" />
+  </a>
+</div>
 
 ---
 
