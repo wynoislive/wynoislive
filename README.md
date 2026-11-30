@@ -18,10 +18,18 @@
   <a href="mailto:wynoislive1@gmail.com"><img src="https://img.shields.io/badge/Gmail-wynoislive1@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
 </p>
 
-<!-- Profile Views -->
+<!-- Profile Views & Followers -->
 <p>
   <img src="https://komarev.com/ghpvc/?username=wynoislive&label=PROFILE%20VIEWS&color=00F7FF&style=for-the-badge" alt="Profile Views" />
+  <img src="https://img.shields.io/github/followers/wynoislive?label=FOLLOWERS&style=for-the-badge&color=9146FF&logo=github" alt="GitHub Followers" />
 </p>
+
+<!-- Contribution Snake Animation (Powered by .github/workflows/snake.yml) -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wynoislive/wynoislive/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/wynoislive/wynoislive/output/github-contribution-grid-snake.svg" />
+  <img alt="github-snake" src="https://raw.githubusercontent.com/wynoislive/wynoislive/output/github-contribution-grid-snake-dark.svg" width="100%" />
+</picture>
 
 </div>
 
@@ -120,7 +128,7 @@ fun_fact: "There is nothing funny."
 
 ---
 
-### 📊 GitHub Telemetry
+### 📊 GitHub Telemetry & 3D Activity
 
 <div align="center">
   <img height="170em" src="https://github-readme-stats.vercel.app/api?username=wynoislive&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F7FF&icon_color=9146FF" alt="Wyno's GitHub Stats" />
@@ -129,6 +137,20 @@ fun_fact: "There is nothing funny."
 
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=wynoislive&theme=tokyonight&hide_border=true&background=0D1117&ring=00F7FF&fire=9146FF&currStreakLabel=00F7FF" alt="GitHub Streak" />
+</div>
+
+<br/>
+
+<div align="center">
+  <!-- 3D Isometric Contribution Graph (Powered by .github/workflows/metrics.yml) -->
+  <img src="https://raw.githubusercontent.com/wynoislive/wynoislive/main/profile-3d-contrib/profile-night-rainbow.svg" alt="3D Contribution Graph" width="90%" />
+</div>
+
+<br/>
+
+<div align="center">
+  <!-- GitHub Activity Graph -->
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=wynoislive&bg_color=0D1117&color=00F7FF&line=9146FF&point=00F7FF&area=true&hide_border=true" alt="Activity Graph" width="95%" />
 </div>
 
 <br/>
